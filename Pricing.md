@@ -20,7 +20,11 @@ For the Google Text-to-Speech API it depends on which voice you choose and how c
 | WaveNet voices US            | $0.000016 per character (US$16 per 1 million characters) |
 
 Neural2 voices US		$0.000016 per byte (US$16 per 1 million bytes)
+
 Polyglot (Preview) voices US	$0.000016 per byte (US$16 per 1 million bytes)
+
 Studio (Preview) voices US	$0.00016 per byte (US$160 per 1 million bytes)
+
 Standard voices US		$0.000004 per character (US$4 per 1 million characters)
+
 WaveNet voices US	$0.000016 per character (US$16 per 1 million characters)
