@@ -1,5 +1,5 @@
 # Overview
-This extension has no cost, it's provided for free. However, the pricing for this bot is going to be consumption based with Open AI and Google, and can be quite complex, where the more you use it, the more it costs. However, you can expect that with reasonable usage it’s not going to exceed $20 a month, streamers are doing 100’s of queries a month and not having it be at high cost. There are two basic fees for each question asked. First the fees from OpenAI and then the fees from Google Cloud for the TTS. 
+This extension has no cost, it's provided for free. However, the pricing for this bot is going to be consumption based with Open AI and Google, and can be quite complex, where the more you use it, the more it costs. However, you can expect that with reasonable usage it’s not going to exceed $20 a month, streamers are doing 100’s of queries a month and it doesn't cost that much. There are two basic fees for each question asked. First the fees from OpenAI and then the fees from Google Cloud for the TTS. 
 
 # OpenAI
 ## [https://openai.com/pricing](https://openai.com/pricing)
