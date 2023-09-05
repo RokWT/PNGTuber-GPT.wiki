@@ -18,6 +18,8 @@ For the Google Text-to-Speech API it depends on which voice you choose and how c
 # Google
 ## [https://cloud.google.com/text-to-speech/pricing](https://cloud.google.com/text-to-speech/pricing)
 
+Google gives you $300 in credit for the first 90 days to try out their text-to-speech service. After which they charge the following rates for all the text that is converted to speech for your stream:
+
 | Voice Type                   | Pricing                                                  |
 | :--------------------------- | :------------------------------------------------------- |
 | Neural2 voices US            | $0.000016 per byte (US$16 per 1 million bytes)           |
