@@ -27,3 +27,5 @@ Google gives you $300 in credit for the first 90 days to try out their text-to-s
 | Studio (Preview) voices US   | $0.00016 per byte (US$160 per 1 million bytes)           |
 | Standard voices US           | I$0.000004 per character (US$4 per 1 million characters) |
 | WaveNet voices US            | $0.000016 per character (US$16 per 1 million characters) |
+
+As you can see, we are paying just pennies for the typical GPT transaction. The best advice is to kind of understand it’s not going to be super expensive, deploy it, and see how much it uses with your stream for a day and extrapolate that. You can then adjust the pricing on redemptions until the usage is within line of what you want to spend. Just increase the cost until it slows down. You can also implement cooldowns to make sure they are not overused or abused.
