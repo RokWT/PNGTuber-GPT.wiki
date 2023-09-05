@@ -9,8 +9,14 @@ The prompt will also include parameters such as the length of the response. You 
 There are a variety of software and cloud components that enable this to work. This is one path of many, and it is beyond the scope of this document to teach you how to configure each one. You can utilize ChatGPT to answer questions about how to do this for other providers, or research their documentation. The overall methodology shouldn’t change too much until new innovative features are added. 
 
 •	Streamer.bot (Supercharge your Live Stream | Streamer.bot) – used to execute custom actions based on events that happen on Twitch. 
+
 •	Speaker.bot (Speaker.bot · Speaker.bot) – used to playback TTS on stream
+
 •	Google TTS (Text-to-Speech AI: Lifelike Speech Synthesis  |  Google Cloud) – Used to convert the responses from GPT to dialog on the stream
-•	OpenAI GPT 3.5 Turbo, Optimized for Dialog (Models - OpenAI API) – Used to take our prompt and convert it to a generative response that can be spoken on stream, also used to moderate for hate/harmful speech
+
+•	OpenAI GPT 3.5 Turbo, Optimized for Dialog (Models - OpenAI API) – Used to take our prompt and convert it to a generative response that can be 
+spoken on stream, also used to moderate for hate/harmful speech
+
 •	Custom C# Code for Streamer.bot - This will execute the call to the OpenAI API and return the response to the Speaker.bot
+
 •	PNGTuber Software – Used to animate the character on the stream when talking.
