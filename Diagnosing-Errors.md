@@ -8,6 +8,5 @@ Flagged Categories: These are the categories the content was flagged for
 Response: This is the raw response we received back from ChatGPT
 
 If we receive an invalid response back from GPT, the entire debug error will print instead of the expected data. 
-* It creates a new file called message_log.json that contains all the messages it captures from Twitch
-* It only keeps the last 15 messages, and deletes older ones with each new message
+* It only keeps the last 20 messages, and deletes older ones with each new message
 * The messages are passed into the prompt automatically so that the bot has context of what is being said in chat
