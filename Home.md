@@ -1,6 +1,8 @@
 # Welcome to the PNGTuber-GPT Wiki
 This is a custom C# action for Streamer.bot and Speaker.bot to add a GPT-based PNGTuber to your stream!
 
+Check out the Getting Started guide here: https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Getting-Started
+
 # Purpose
 This document intends to show how to write a bot that connects to Twitch Chat and allows people to either redeem channel points or give bits to ask the bot questions. The question or prompt will be relayed to ChatGPT to generate a response, and then the response will be played back on-stream using a PNGTuber sidekick. The bot will respond in-character using a lore file that provides directives to the bot on the character it should play and how it should respond. 
 The prompt will also include parameters such as the length of the response. You will also provide directions on how creative or literal the bot should be in its responses. The bot will connect to the moderation endpoint of ChatGPT to prevent hate or harmful prompts from being passed through. The bot should be able to remember things about users that they can redeem via points or bits to “train” the bot, and the bot should only reference specific users in this database when they are mentioned in a prompt. 
