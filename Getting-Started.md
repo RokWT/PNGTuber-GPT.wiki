@@ -20,12 +20,12 @@
 
 [Create TTS Action for Events](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Create-TTS-Action-for-Events)
 
-[Diagnosing Errors](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Diagnosing-Errors)
-
 [Create PNGTuber and route audio to the PNGTuber](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Create-PNGTuber-and-route-audio-to-the-PNGTuber)
 
 [Word Replacements](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Word-Replacements)
 
 [Bot Memory](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Bot-Memory)
+
+[Diagnosing Errors](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Diagnosing-Errors)
 
 [TTS Commands Reference](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/TTS-Commands-Reference)
