@@ -4,7 +4,7 @@ In this section we will configure our Text-to-Speech API and choose our voice fo
 Download and install Speaker.bot from [https://speaker.bot](https://speaker.bot)
 
 1.	Open Speaker.bot
-2.	Navigate to Settings  Accounts  Twitch.
+2.	Navigate to Settings --> Accounts --> Twitch.
 3.	Click Login to go to your default browser.
 4.	Login to Twitch and Authorize the permissions.
 5.	Navigate to Settings  Speech Engines
