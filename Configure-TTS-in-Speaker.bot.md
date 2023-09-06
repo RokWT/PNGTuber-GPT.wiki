@@ -1,6 +1,8 @@
 # Configure TTS in Speaker.bot
 In this section we will configure our Text-to-Speech API and choose our voice for the bot. You may consider using a program such as Virtual Audio Cable to route this into OBS on its own dedicated channel. 
 
+Download and install Speaker.bot from [https://speaker.bot](https://speaker.bot)
+
 1.	Open Speaker.bot
 2.	Navigate to Settings  Accounts  Twitch.
 3.	Click Login to go to your default browser.
