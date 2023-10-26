@@ -10,6 +10,8 @@
 
 [Update Variables in Streamer.bot](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Update-Variables-in-Streamer.bot)
 
+[Steamer.bot Variable Screenshots](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Variables-in-Streamer.bot#the-following-variables-have-to-be-set-or-the-bot-will-not-work)
+
 [Import Solution to Streamer.bot](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Import-Solution-to-Streamer.bot)
 
 [Moderation Configuration](https://github.com/RapidRabbit-11485/PNGTuber-GPT/wiki/Moderation-Configuration)
